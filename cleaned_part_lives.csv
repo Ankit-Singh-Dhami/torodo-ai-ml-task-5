@@ -1,0 +1,702 @@
+part_id,loom,hall,part,supplier,loom_speed,humidity,vibration_day_10,fitted_on,removed_on,reason,raw_duration_days,duration_days,event_observed,status
+P0001,L01,B,Picker,Suvarna,148,59,1.73,2023-03-03,2023-08-31,failed,181.0,181,1,failed
+P0002,L01,B,Picker,Suvarna,148,52,1.92,2023-09-01,2024-06-07,failed,280.0,280,1,failed
+P0003,L01,B,Picker,Suvarna,148,61,2.0,2024-06-08,2024-10-29,failed,143.0,143,1,failed
+P0004,L01,B,Picker,Rudrani,148,58,2.23,2024-10-29,2025-05-05,planned change,188.0,188,0,censored
+P0005,L01,B,Picker,Suvarna,148,57,2.63,2025-05-05,2025-10-26,failed,174.0,174,1,failed
+P0006,L01,B,Picker,Suvarna,148,60,1.71,2025-10-26,2026-06-22,failed,239.0,239,1,failed
+P0007,L01,B,Picker,Suvarna,148,64,2.26,2026-06-22,2026-11-12,failed,143.0,143,1,failed
+P0008,L01,B,Picker,Rudrani,148,53,2.9,2026-11-12,,still running,,44,0,censored
+P0009,L01,B,Shuttle box,Rudrani,148,62,1.69,2023-02-14,2023-07-22,planned change,158.0,158,0,censored
+P0010,L01,B,Shuttle box,Suvarna,148,53,1.97,2023-07-22,2024-01-26,failed,188.0,188,1,failed
+P0011,L01,B,Shuttle box,Suvarna,148,66,4.82,2024-01-26,2024-02-14,failed,19.0,19,1,failed
+P0012,L01,B,Shuttle box,Suvarna,148,63,1.96,2024-02-14,2025-01-17,failed,338.0,338,1,failed
+P0013,L01,B,Shuttle box,Suvarna,148,58,2.38,2025-01-19,2025-06-17,failed,149.0,149,1,failed
+P0014,L01,B,Shuttle box,Rudrani,148,56,2.61,2025-06-17,2025-12-20,failed,186.0,186,1,failed
+P0015,L01,B,Shuttle box,Suvarna,148,65,1.78,2025-12-20,,still running,,371,0,censored
+P0016,L02,C,Picker,Suvarna,172,55,2.01,2023-01-17,2023-06-22,failed,156.0,156,1,failed
+P0017,L02,C,Picker,Suvarna,172,49,1.65,2023-06-22,2023-12-18,failed,179.0,179,1,failed
+P0018,L02,C,Picker,Suvarna,172,51,2.05,2023-12-20,2024-04-25,failed,127.0,127,1,failed
+P0019,L02,C,Picker,Suvarna,172,55,2.2,2024-04-25,2024-08-06,failed,103.0,103,1,failed
+P0020,L02,C,Picker,Suvarna,172,60,2.22,2024-08-07,2024-12-02,failed,117.0,117,1,failed
+P0021,L02,C,Picker,Suvarna,172,52,2.38,2024-12-02,2025-06-21,failed,201.0,201,1,failed
+P0022,L02,C,Picker,Suvarna,172,52,1.77,2025-06-21,2025-11-18,failed,150.0,150,1,failed
+P0023,L02,C,Picker,Rudrani,172,53,2.1,2025-11-19,2026-03-26,failed,127.0,127,1,failed
+P0024,L02,C,Picker,Suvarna,172,55,2.12,2026-03-28,2026-08-07,failed,132.0,132,1,failed
+P0025,L02,C,Picker,Rudrani,172,47,2.5,2026-08-09,2026-10-08,failed,60.0,60,1,failed
+P0026,L02,C,Picker,Rudrani,172,52,2.04,2026-10-08,,still running,,79,0,censored
+P0027,L02,C,Shuttle box,Suvarna,172,50,1.91,2023-02-24,2023-10-15,planned change,233.0,233,0,censored
+P0028,L02,C,Shuttle box,Suvarna,172,50,1.12,2023-10-15,2024-03-20,planned change,157.0,157,0,censored
+P0029,L02,C,Shuttle box,Suvarna,172,55,2.25,2024-03-20,2025-05-20,failed,426.0,426,1,failed
+P0030,L02,C,Shuttle box,Suvarna,172,52,3.01,2025-05-20,2025-07-16,failed,57.0,57,1,failed
+P0031,L02,C,Shuttle box,Suvarna,172,51,1.72,2025-07-16,2026-05-03,failed,291.0,291,1,failed
+P0032,L02,C,Shuttle box,Rudrani,172,55,1.41,2026-05-05,2026-08-13,failed,100.0,100,1,failed
+P0033,L02,C,Shuttle box,Rudrani,172,46,2.03,2026-08-13,,still running,,135,0,censored
+P0034,L03,B,Picker,Suvarna,172,63,1.83,2023-02-16,2023-11-07,failed,264.0,264,1,failed
+P0035,L03,B,Picker,Rudrani,172,60,2.82,2023-11-08,2023-12-29,failed,51.0,51,1,failed
+P0036,L03,B,Picker,Rudrani,172,55,1.84,2023-12-29,2024-05-03,failed,126.0,126,1,failed
+P0037,L03,B,Picker,Rudrani,172,60,2.04,2024-05-03,2024-08-10,failed,99.0,99,1,failed
+P0038,L03,B,Picker,Suvarna,172,57,1.9,2024-08-11,2025-02-08,failed,181.0,181,1,failed
+P0039,L03,B,Picker,Rudrani,172,62,2.14,2025-02-08,2025-04-21,failed,72.0,72,1,failed
+P0040,L03,B,Picker,Rudrani,172,58,1.63,2025-04-21,2025-07-22,failed,92.0,92,1,failed
+P0042,L03,B,Picker,Rudrani,172,53,2.08,2025-10-18,2026-01-31,failed,105.0,105,1,failed
+P0043,L03,B,Picker,Suvarna,172,55,2.47,2026-02-01,2026-04-24,failed,82.0,82,1,failed
+P0044,L03,B,Picker,Suvarna,172,63,1.62,2026-04-25,2026-07-18,failed,84.0,84,1,failed
+P0045,L03,B,Picker,Suvarna,172,55,1.52,2026-07-19,,still running,,160,0,censored
+P0046,L03,B,Shuttle box,Suvarna,172,58,2.38,2023-02-05,2023-05-27,failed,111.0,111,1,failed
+P0047,L03,B,Shuttle box,Suvarna,172,63,1.8,2023-05-27,2023-11-24,failed,181.0,181,1,failed
+P0048,L03,B,Shuttle box,Suvarna,172,60,2.61,2023-11-24,2024-02-25,failed,93.0,93,1,failed
+P0049,L03,B,Shuttle box,Suvarna,172,65,2.12,2024-02-27,2024-09-06,failed,192.0,192,1,failed
+P0050,L03,B,Shuttle box,Rudrani,172,65,3.07,2024-09-06,2024-11-19,failed,74.0,74,1,failed
+P0051,L03,B,Shuttle box,Rudrani,172,60,1.59,2024-11-21,2025-06-30,failed,221.0,221,1,failed
+P0052,L03,B,Shuttle box,Suvarna,172,56,1.96,2025-07-02,2025-10-13,failed,103.0,103,1,failed
+P0053,L03,B,Shuttle box,Suvarna,172,66,2.0,2025-10-14,2026-03-22,planned change,159.0,159,0,censored
+P0054,L03,B,Shuttle box,Suvarna,172,63,1.69,2026-03-24,,still running,,277,0,censored
+P0055,L04,A,Picker,Rudrani,148,60,1.78,2023-02-22,2024-01-21,failed,333.0,333,1,failed
+P0056,L04,A,Picker,Rudrani,148,62,1.68,2024-01-23,2024-07-21,failed,180.0,180,1,failed
+P0057,L04,A,Picker,Rudrani,148,63,1.74,2024-07-22,2025-01-28,failed,190.0,190,1,failed
+P0058,L04,A,Picker,Suvarna,148,68,2.12,2025-01-30,2025-07-15,failed,166.0,166,1,failed
+P0059,L04,A,Picker,Rudrani,148,65,1.88,2025-07-17,2026-04-21,failed,278.0,278,1,failed
+P0060,L04,A,Picker,Rudrani,148,54,2.84,2026-04-23,2026-06-20,failed,58.0,58,1,failed
+P0061,L04,A,Picker,Suvarna,148,65,2.68,2026-06-20,2026-07-26,failed,36.0,36,1,failed
+P0062,L04,A,Picker,Suvarna,148,72,1.76,2026-07-28,,still running,,151,0,censored
+P0063,L04,A,Shuttle box,Suvarna,148,65,2.17,2023-01-02,2023-05-10,failed,128.0,128,1,failed
+P0064,L04,A,Shuttle box,Suvarna,148,63,1.99,2023-05-10,2024-04-17,failed,343.0,343,1,failed
+P0065,L04,A,Shuttle box,Suvarna,148,56,1.51,2024-04-19,2025-03-09,failed,324.0,324,1,failed
+P0066,L04,A,Shuttle box,Rudrani,148,72,1.6,2025-03-10,2025-08-17,planned change,160.0,160,0,censored
+P0067,L04,A,Shuttle box,Suvarna,148,61,1.85,2025-08-19,2026-03-26,failed,219.0,219,1,failed
+P0068,L04,A,Shuttle box,Rudrani,148,62,2.17,2026-03-26,2026-06-26,failed,92.0,92,1,failed
+P0069,L04,A,Shuttle box,Suvarna,148,58,1.59,2026-06-26,,still running,,183,0,censored
+P0070,L05,C,Picker,Suvarna,164,54,2.09,2023-01-02,2023-04-07,failed,95.0,95,1,failed
+P0071,L05,C,Picker,Rudrani,164,53,2.38,2023-04-08,2023-06-15,failed,68.0,68,1,failed
+P0072,L05,C,Picker,Rudrani,164,47,2.05,2023-06-16,2023-10-07,failed,113.0,113,1,failed
+P0073,L05,C,Picker,Suvarna,164,50,2.24,2023-10-09,2024-05-01,failed,205.0,205,1,failed
+P0074,L05,C,Picker,Suvarna,164,48,2.07,2024-05-02,2024-10-22,failed,173.0,173,1,failed
+P0075,L05,C,Picker,Rudrani,164,39,2.07,2024-10-22,2025-04-09,failed,169.0,169,1,failed
+P0076,L05,C,Picker,Rudrani,164,50,2.01,2025-04-09,2025-07-21,failed,103.0,103,1,failed
+P0077,L05,C,Picker,Suvarna,164,57,2.46,2025-07-21,2025-11-25,failed,127.0,127,1,failed
+P0078,L05,C,Picker,Rudrani,164,51,2.43,2025-11-25,2026-03-02,failed,97.0,97,1,failed
+P0079,L05,C,Picker,Suvarna,164,46,1.36,2026-03-03,2026-07-28,failed,147.0,147,1,failed
+P0080,L05,C,Picker,Rudrani,164,49,7.2,2026-07-28,2026-08-08,failed,11.0,11,1,failed
+P0081,L05,C,Picker,Rudrani,164,55,2.06,2026-08-10,,still running,,138,0,censored
+P0082,L05,C,Shuttle box,Suvarna,164,50,2.46,2023-01-23,2023-08-26,planned change,215.0,215,0,censored
+P0083,L05,C,Shuttle box,Rudrani,164,57,1.58,2023-08-27,2024-05-01,failed,248.0,248,1,failed
+P0084,L05,C,Shuttle box,Suvarna,164,51,1.52,2024-05-01,2025-05-04,failed,368.0,368,1,failed
+P0085,L05,C,Shuttle box,Suvarna,164,53,1.28,2025-05-04,2025-12-31,failed,241.0,241,1,failed
+P0086,L05,C,Shuttle box,Rudrani,164,53,2.31,2025-12-31,2026-06-16,failed,167.0,167,1,failed
+P0087,L05,C,Shuttle box,Suvarna,164,48,2.24,2026-06-16,2026-09-10,failed,86.0,86,1,failed
+P0088,L05,C,Shuttle box,Rudrani,164,47,2.19,2026-09-10,,still running,,107,0,censored
+P0089,L06,A,Picker,Rudrani,156,64,2.88,2023-02-15,2023-04-15,failed,59.0,59,1,failed
+P0090,L06,A,Picker,Rudrani,156,64,2.63,2023-04-15,2023-06-29,failed,75.0,75,1,failed
+P0091,L06,A,Picker,Rudrani,156,68,1.62,2023-07-01,2024-02-11,failed,225.0,225,1,failed
+P0092,L06,A,Picker,Suvarna,156,69,2.13,2024-02-11,2024-10-21,failed,253.0,253,1,failed
+P0093,L06,A,Picker,Rudrani,156,60,2.29,2024-10-21,2024-12-28,failed,68.0,68,1,failed
+P0094,L06,A,Picker,Suvarna,156,59,1.68,2024-12-29,2025-06-22,failed,175.0,175,1,failed
+P0095,L06,A,Picker,Suvarna,156,62,1.87,2025-06-22,2025-11-23,planned change,154.0,154,0,censored
+P0096,L06,A,Picker,Suvarna,156,62,2.42,2025-11-24,2026-04-02,failed,129.0,129,1,failed
+P0097,L06,A,Picker,Suvarna,156,65,1.81,2026-04-03,,still running,,267,0,censored
+P0098,L06,A,Shuttle box,Suvarna,156,56,1.26,2023-01-11,2024-05-27,failed,502.0,502,1,failed
+P0099,L06,A,Shuttle box,Suvarna,156,62,1.89,2024-05-27,2024-12-08,failed,195.0,195,1,failed
+P0100,L06,A,Shuttle box,Suvarna,156,70,1.81,2024-12-09,2025-05-13,failed,155.0,155,1,failed
+P0101,L06,A,Shuttle box,Rudrani,156,61,2.17,2025-05-14,2025-11-05,failed,175.0,175,1,failed
+P0102,L06,A,Shuttle box,Suvarna,156,63,1.86,2025-11-07,,still running,,414,0,censored
+P0103,L07,A,Picker,Suvarna,180,64,2.05,2023-01-13,2023-08-01,failed,200.0,200,1,failed
+P0104,L07,A,Picker,Rudrani,180,61,2.42,2023-08-02,2023-11-01,failed,91.0,91,1,failed
+P0105,L07,A,Picker,Suvarna,180,59,2.62,2023-11-01,2024-01-10,failed,70.0,70,1,failed
+P0106,L07,A,Picker,Suvarna,180,71,1.82,2024-01-11,2024-10-03,failed,266.0,266,1,failed
+P0107,L07,A,Picker,Rudrani,180,57,2.08,2024-10-03,2024-12-16,failed,74.0,74,1,failed
+P0108,L07,A,Picker,Suvarna,180,57,2.32,2024-12-16,2025-02-18,failed,64.0,64,1,failed
+P0109,L07,A,Picker,Rudrani,180,65,2.1,2025-02-19,2025-05-17,failed,87.0,87,1,failed
+P0110,L07,A,Picker,Suvarna,180,64,2.79,2025-05-19,2025-07-20,failed,62.0,62,1,failed
+P0111,L07,A,Picker,Suvarna,180,65,2.12,2025-07-20,2025-10-20,failed,92.0,92,1,failed
+P0112,L07,A,Picker,Rudrani,180,65,2.86,2025-10-21,2025-11-25,failed,35.0,35,1,failed
+P0113,L07,A,Picker,Suvarna,180,58,1.74,2025-11-27,2026-03-02,failed,95.0,95,1,failed
+P0114,L07,A,Picker,Rudrani,180,61,1.81,2026-03-02,2026-07-16,failed,136.0,136,1,failed
+P0115,L07,A,Picker,Rudrani,180,62,2.34,2026-07-17,,still running,,162,0,censored
+P0116,L07,A,Shuttle box,Suvarna,180,63,1.51,2023-02-09,2023-10-08,planned change,241.0,241,0,censored
+P0117,L07,A,Shuttle box,Rudrani,180,64,2.22,2023-10-10,2024-01-24,failed,106.0,106,1,failed
+P0118,L07,A,Shuttle box,Suvarna,180,64,1.74,2024-01-26,2024-06-27,failed,153.0,153,1,failed
+P0119,L07,A,Shuttle box,Suvarna,180,69,1.4,2024-06-27,2024-11-27,failed,153.0,153,1,failed
+P0120,L07,A,Shuttle box,Suvarna,180,69,1.77,2024-11-28,2025-10-19,failed,325.0,325,1,failed
+P0121,L07,A,Shuttle box,Suvarna,180,58,2.13,2025-10-20,2026-10-04,failed,349.0,349,1,failed
+P0122,L07,A,Shuttle box,Rudrani,180,60,2.07,2026-10-04,,still running,,83,0,censored
+P0123,L08,C,Picker,Suvarna,164,48,2.06,2023-01-05,2023-10-25,failed,293.0,293,1,failed
+P0124,L08,C,Picker,Suvarna,164,50,2.1,2023-10-25,2024-05-12,failed,200.0,200,1,failed
+P0125,L08,C,Picker,Rudrani,164,54,1.95,2024-05-12,2024-10-31,failed,172.0,172,1,failed
+P0126,L08,C,Picker,Suvarna,164,48,2.48,2024-10-31,2025-02-22,failed,114.0,114,1,failed
+P0127,L08,C,Picker,Rudrani,164,50,2.57,2025-02-24,2025-05-14,failed,79.0,79,1,failed
+P0128,L08,C,Picker,Rudrani,164,55,1.98,2025-05-16,2025-09-17,failed,124.0,124,1,failed
+P0129,L08,C,Picker,Rudrani,164,51,2.36,2025-09-19,2026-02-03,failed,137.0,137,1,failed
+P0130,L08,C,Picker,Rudrani,164,44,2.53,2026-02-03,2026-04-18,failed,74.0,74,1,failed
+P0131,L08,C,Picker,Suvarna,164,54,2.52,2026-04-18,2026-08-19,failed,123.0,123,1,failed
+P0132,L08,C,Picker,Suvarna,164,50,2.2,2026-08-21,,still running,,127,0,censored
+P0133,L08,C,Shuttle box,Suvarna,164,55,1.59,2023-02-21,2023-10-06,planned change,227.0,227,0,censored
+P0134,L08,C,Shuttle box,Rudrani,164,45,1.71,2023-10-07,2024-05-15,failed,221.0,221,1,failed
+P0135,L08,C,Shuttle box,Rudrani,164,61,2.28,2024-05-17,2024-12-16,failed,213.0,213,1,failed
+P0136,L08,C,Shuttle box,Suvarna,164,50,2.18,2024-12-18,2026-06-21,failed,550.0,550,1,failed
+P0137,L08,C,Shuttle box,Rudrani,164,59,1.76,2026-06-21,2026-09-14,failed,85.0,85,1,failed
+P0138,L08,C,Shuttle box,Suvarna,164,43,2.36,2026-09-14,,still running,,103,0,censored
+P0139,L09,A,Picker,Suvarna,148,69,1.77,2023-02-19,2023-08-06,failed,168.0,168,1,failed
+P0140,L09,A,Picker,Suvarna,148,57,2.51,2023-08-06,2023-10-25,failed,80.0,80,1,failed
+P0141,L09,A,Picker,Suvarna,148,71,2.33,2023-10-26,2024-03-10,failed,136.0,136,1,failed
+P0142,L09,A,Picker,Rudrani,148,62,2.09,2024-03-10,2024-09-19,failed,193.0,193,1,failed
+P0143,L09,A,Picker,Rudrani,148,64,2.75,2024-09-20,2025-01-18,failed,120.0,120,1,failed
+P0144,L09,A,Picker,Rudrani,148,64,1.58,2025-01-20,2025-04-09,failed,79.0,79,1,failed
+P0145,L09,A,Picker,Suvarna,148,60,1.54,2025-04-10,2026-02-13,failed,309.0,309,1,failed
+P0146,L09,A,Picker,Rudrani,148,61,2.46,2026-02-13,2026-06-08,failed,115.0,115,1,failed
+P0147,L09,A,Picker,Suvarna,148,61,1.84,2026-06-08,2026-11-20,failed,165.0,165,1,failed
+P0148,L09,A,Picker,Suvarna,148,65,2.39,2026-11-22,,still running,,34,0,censored
+P0149,L09,A,Shuttle box,Suvarna,148,67,1.54,2023-01-07,2024-07-18,failed,558.0,558,1,failed
+P0150,L09,A,Shuttle box,Suvarna,148,64,2.07,2024-07-18,2025-04-06,failed,262.0,262,1,failed
+P0151,L09,A,Shuttle box,Rudrani,148,66,2.19,2025-04-06,2025-11-09,failed,217.0,217,1,failed
+P0152,L09,A,Shuttle box,Suvarna,148,62,1.77,2025-11-11,2026-11-03,failed,357.0,357,1,failed
+P0153,L09,A,Shuttle box,Rudrani,148,69,1.28,2026-11-03,,still running,,53,0,censored
+P0154,L10,A,Picker,Rudrani,172,67,2.02,2023-02-02,2023-06-18,failed,136.0,136,1,failed
+P0155,L10,A,Picker,Rudrani,172,57,2.21,2023-06-20,2023-08-23,failed,64.0,64,1,failed
+P0156,L10,A,Picker,Suvarna,172,62,1.8,2023-08-23,2024-01-17,failed,147.0,147,1,failed
+P0157,L10,A,Picker,Suvarna,172,72,1.66,2024-01-18,2024-08-01,planned change,196.0,196,0,censored
+P0158,L10,A,Picker,Suvarna,172,64,2.01,2024-08-01,2025-04-04,failed,246.0,246,1,failed
+P0159,L10,A,Picker,Suvarna,172,66,1.83,2025-04-06,2025-10-02,failed,179.0,179,1,failed
+P0160,L10,A,Picker,Suvarna,172,68,2.13,2025-10-03,2026-05-12,failed,221.0,221,1,failed
+P0161,L10,A,Picker,Rudrani,172,70,2.03,2026-05-14,2026-09-07,failed,116.0,116,1,failed
+P0162,L10,A,Picker,Rudrani,172,63,1.74,2026-09-07,2026-11-15,failed,69.0,69,1,failed
+P0163,L10,A,Picker,Rudrani,172,62,2.3,2026-11-17,,still running,,39,0,censored
+P0164,L10,A,Shuttle box,Suvarna,172,66,1.79,2023-01-18,2023-09-13,failed,238.0,238,1,failed
+P0165,L10,A,Shuttle box,Rudrani,172,62,2.81,2023-09-15,2023-11-10,failed,56.0,56,1,failed
+P0166,L10,A,Shuttle box,Suvarna,172,65,2.3,2023-11-11,2024-09-20,failed,314.0,314,1,failed
+P0167,L10,A,Shuttle box,Suvarna,172,61,1.94,2024-09-21,2025-03-18,planned change,178.0,178,0,censored
+P0168,L10,A,Shuttle box,Suvarna,172,67,2.12,2025-03-18,2025-12-17,failed,274.0,274,1,failed
+P0169,L10,A,Shuttle box,Rudrani,172,62,1.54,2025-12-17,2026-06-20,planned change,185.0,185,0,censored
+P0170,L10,A,Shuttle box,Rudrani,172,67,1.76,2026-06-21,2026-11-22,failed,154.0,154,1,failed
+P0171,L10,A,Shuttle box,Suvarna,172,67,1.62,2026-11-22,,still running,,34,0,censored
+P0172,L11,B,Picker,Rudrani,164,61,2.53,2023-02-23,2023-04-06,failed,42.0,42,1,failed
+P0173,L11,B,Picker,Rudrani,164,54,2.35,2023-04-07,2023-06-23,failed,77.0,77,1,failed
+P0174,L11,B,Picker,Suvarna,164,60,2.05,2023-06-23,2023-11-21,failed,151.0,151,1,failed
+P0175,L11,B,Picker,Suvarna,164,57,1.83,2023-11-21,2024-03-19,failed,119.0,119,1,failed
+P0176,L11,B,Picker,Suvarna,164,51,1.9,2024-03-19,2024-12-18,failed,274.0,274,1,failed
+P0177,L11,B,Picker,Rudrani,164,55,2.25,2024-12-18,2025-03-29,failed,101.0,101,1,failed
+P0178,L11,B,Picker,Rudrani,164,49,2.21,2025-03-29,2025-09-06,failed,161.0,161,1,failed
+P0179,L11,B,Picker,Rudrani,164,57,2.21,2025-09-06,2026-01-07,failed,123.0,123,1,failed
+P0180,L11,B,Picker,Rudrani,164,59,2.21,2026-01-08,2026-05-26,failed,138.0,138,1,failed
+P0181,L11,B,Picker,Suvarna,164,52,1.8,2026-05-26,2026-08-05,failed,71.0,71,1,failed
+P0182,L11,B,Picker,Rudrani,164,56,1.97,2026-08-05,,still running,,143,0,censored
+P0183,L11,B,Shuttle box,Rudrani,164,55,2.26,2023-01-27,2023-05-13,failed,106.0,106,1,failed
+P0184,L11,B,Shuttle box,Rudrani,164,55,1.93,2023-05-15,2023-11-06,failed,175.0,175,1,failed
+P0185,L11,B,Shuttle box,Suvarna,164,57,1.88,2023-11-06,2024-06-22,failed,229.0,229,1,failed
+P0186,L11,B,Shuttle box,Suvarna,164,54,1.22,2024-06-22,2025-03-15,failed,266.0,266,1,failed
+P0187,L11,B,Shuttle box,Suvarna,164,62,1.73,2025-03-16,2025-10-01,failed,199.0,199,1,failed
+P0188,L11,B,Shuttle box,Rudrani,164,59,2.35,2025-10-03,2026-01-05,failed,94.0,94,1,failed
+P0189,L11,B,Shuttle box,Rudrani,164,54,2.33,2026-01-06,2026-04-16,failed,100.0,100,1,failed
+P0190,L11,B,Shuttle box,Rudrani,164,68,1.91,2026-04-18,2026-09-30,failed,165.0,165,1,failed
+P0191,L11,B,Shuttle box,Suvarna,164,65,2.17,2026-10-02,,still running,,85,0,censored
+P0192,L12,A,Picker,Suvarna,180,59,1.23,2023-01-02,2023-09-11,failed,252.0,252,1,failed
+P0193,L12,A,Picker,Suvarna,180,66,1.12,2023-09-11,2024-02-27,failed,169.0,169,1,failed
+P0194,L12,A,Picker,Suvarna,180,59,1.62,2024-02-29,2024-09-09,failed,193.0,193,1,failed
+P0195,L12,A,Picker,Suvarna,180,59,2.22,2024-09-11,2025-07-11,failed,303.0,303,1,failed
+P0196,L12,A,Picker,Rudrani,180,64,3.45,2025-07-12,2025-08-15,failed,34.0,34,1,failed
+P0197,L12,A,Picker,Suvarna,180,72,1.23,2025-08-16,2026-05-11,failed,268.0,268,1,failed
+P0198,L12,A,Picker,Suvarna,180,72,1.91,2026-05-12,2026-10-09,failed,150.0,150,1,failed
+P0199,L12,A,Picker,Rudrani,180,68,1.91,2026-10-11,,still running,,76,0,censored
+P0200,L12,A,Shuttle box,Suvarna,180,61,2.62,2023-02-20,2023-05-05,failed,74.0,74,1,failed
+P0201,L12,A,Shuttle box,Rudrani,180,67,1.94,2023-05-05,2023-10-15,failed,163.0,163,1,failed
+P0202,L12,A,Shuttle box,Rudrani,180,58,2.27,2023-10-15,2024-03-19,failed,156.0,156,1,failed
+P0203,L12,A,Shuttle box,Rudrani,180,61,1.34,2024-03-19,2024-09-09,failed,174.0,174,1,failed
+P0204,L12,A,Shuttle box,Suvarna,180,56,2.09,2024-09-11,2025-03-22,failed,192.0,192,1,failed
+P0205,L12,A,Shuttle box,Suvarna,180,69,2.27,2025-03-22,2025-07-31,failed,131.0,131,1,failed
+P0206,L12,A,Shuttle box,Suvarna,180,68,1.8,2025-08-02,2026-09-16,failed,410.0,410,1,failed
+P0207,L12,A,Shuttle box,Rudrani,180,55,1.87,2026-09-17,,still running,,100,0,censored
+P0208,L13,A,Picker,Suvarna,148,60,2.34,2023-02-02,2023-09-27,failed,237.0,237,1,failed
+P0209,L13,A,Picker,Rudrani,148,54,1.69,2023-09-27,2024-03-02,failed,157.0,157,1,failed
+P0210,L13,A,Picker,Suvarna,148,59,2.12,2024-03-02,2024-09-14,planned change,196.0,196,0,censored
+P0211,L13,A,Picker,Suvarna,148,67,1.26,2024-09-16,2025-03-30,failed,195.0,195,1,failed
+P0212,L13,A,Picker,Suvarna,148,71,1.77,2025-03-30,2025-11-10,failed,225.0,225,1,failed
+P0213,L13,A,Picker,Rudrani,148,67,2.72,2025-11-12,2026-02-07,failed,87.0,87,1,failed
+P0214,L13,A,Picker,Suvarna,148,63,1.77,2026-02-07,2026-10-18,failed,253.0,253,1,failed
+P0215,L13,A,Picker,Suvarna,148,67,2.09,2026-10-20,,still running,,67,0,censored
+P0216,L13,A,Shuttle box,Suvarna,148,69,2.02,2023-02-05,2023-06-26,failed,141.0,141,1,failed
+P0217,L13,A,Shuttle box,Suvarna,148,67,1.23,2023-06-27,2024-01-22,planned change,209.0,209,0,censored
+P0218,L13,A,Shuttle box,Suvarna,148,68,2.08,2024-01-22,2024-12-29,planned change,342.0,342,0,censored
+P0219,L13,A,Shuttle box,Rudrani,148,65,2.56,2024-12-31,2025-02-15,failed,46.0,46,1,failed
+P0220,L13,A,Shuttle box,Suvarna,148,66,2.19,2025-02-15,2025-08-26,planned change,192.0,192,0,censored
+P0221,L13,A,Shuttle box,Rudrani,148,67,2.24,2025-08-26,2026-04-20,failed,237.0,237,1,failed
+P0222,L13,A,Shuttle box,Suvarna,148,66,1.63,2026-04-20,2026-10-29,failed,192.0,192,1,failed
+P0223,L13,A,Shuttle box,Suvarna,148,59,2.23,2026-10-31,,still running,,56,0,censored
+P0224,L14,B,Picker,Rudrani,148,61,2.11,2023-01-25,2023-07-29,failed,185.0,185,1,failed
+P0225,L14,B,Picker,Suvarna,148,55,1.7,2023-07-29,2023-11-28,failed,122.0,122,1,failed
+P0227,L14,B,Picker,Rudrani,148,61,2.6,2024-04-20,2024-07-27,failed,98.0,98,1,failed
+P0228,L14,B,Picker,Rudrani,148,65,1.56,2024-07-27,2025-01-17,failed,174.0,174,1,failed
+P0229,L14,B,Picker,Rudrani,148,59,2.92,2025-01-19,2025-04-18,failed,89.0,89,1,failed
+P0230,L14,B,Picker,Suvarna,148,60,1.1,2025-04-18,2026-02-03,failed,291.0,291,1,failed
+P0231,L14,B,Picker,Rudrani,148,59,1.86,2026-02-03,2026-06-19,failed,136.0,136,1,failed
+P0232,L14,B,Picker,Rudrani,148,58,2.8,2026-06-21,2026-08-20,failed,60.0,60,1,failed
+P0233,L14,B,Picker,Rudrani,148,62,1.75,2026-08-20,,still running,,128,0,censored
+P0234,L14,B,Shuttle box,Rudrani,148,58,2.21,2023-02-25,2023-08-31,failed,187.0,187,1,failed
+P0235,L14,B,Shuttle box,Suvarna,148,56,1.34,2023-08-31,2024-07-18,planned change,322.0,322,0,censored
+P0236,L14,B,Shuttle box,Suvarna,148,55,2.08,2024-07-18,2025-06-16,failed,333.0,333,1,failed
+P0237,L14,B,Shuttle box,Suvarna,148,63,1.56,2025-06-16,2026-04-23,failed,311.0,311,1,failed
+P0238,L14,B,Shuttle box,Suvarna,148,54,1.43,2026-04-25,2026-11-22,failed,211.0,211,1,failed
+P0239,L14,B,Shuttle box,Rudrani,148,49,2.06,2026-11-24,,still running,,32,0,censored
+P0240,L15,A,Picker,Suvarna,148,54,1.5,2023-01-21,2023-07-28,failed,188.0,188,1,failed
+P0241,L15,A,Picker,Suvarna,148,65,2.02,2023-07-29,2024-02-14,planned change,200.0,200,0,censored
+P0242,L15,A,Picker,Rudrani,148,64,1.51,2024-02-14,2024-05-10,failed,86.0,86,1,failed
+P0243,L15,A,Picker,Suvarna,148,59,1.55,2024-05-12,2024-11-15,failed,187.0,187,1,failed
+P0244,L15,A,Picker,Rudrani,148,63,3.26,2024-11-15,2024-12-30,failed,45.0,45,1,failed
+P0245,L15,A,Picker,Suvarna,148,59,2.29,2024-12-30,2025-05-15,failed,136.0,136,1,failed
+P0246,L15,A,Picker,Suvarna,148,58,1.56,2025-05-17,2026-03-02,failed,289.0,289,1,failed
+P0247,L15,A,Picker,Suvarna,148,63,1.85,2026-03-04,2026-07-26,failed,144.0,144,1,failed
+P0248,L15,A,Picker,Suvarna,148,64,2.36,2026-07-28,,still running,,151,0,censored
+P0249,L15,A,Shuttle box,Suvarna,148,61,1.24,2023-01-14,2023-10-19,planned change,278.0,278,0,censored
+P0250,L15,A,Shuttle box,Suvarna,148,57,2.54,2023-10-20,2024-01-29,failed,101.0,101,1,failed
+P0251,L15,A,Shuttle box,Suvarna,148,67,1.92,2024-01-30,2024-09-18,failed,232.0,232,1,failed
+P0252,L15,A,Shuttle box,Suvarna,148,61,1.7,2024-09-18,2025-07-14,failed,299.0,299,1,failed
+P0253,L15,A,Shuttle box,Suvarna,148,66,1.18,2025-07-16,,still running,,528,0,censored
+P0254,L16,C,Picker,Rudrani,164,50,2.32,2023-01-15,2023-04-19,failed,94.0,94,1,failed
+P0255,L16,C,Picker,Suvarna,164,50,2.93,2023-04-19,2023-06-19,failed,61.0,61,1,failed
+P0256,L16,C,Picker,Rudrani,164,46,1.85,2023-06-20,2023-10-12,failed,114.0,114,1,failed
+P0257,L16,C,Picker,Suvarna,164,51,2.19,2023-10-13,2024-02-08,failed,118.0,118,1,failed
+P0258,L16,C,Picker,Suvarna,164,56,3.19,2024-02-09,2024-05-05,failed,86.0,86,1,failed
+P0259,L16,C,Picker,Suvarna,164,47,1.87,2024-05-05,2024-10-09,failed,157.0,157,1,failed
+P0260,L16,C,Picker,Rudrani,164,52,2.59,2024-10-09,2024-12-28,failed,80.0,80,1,failed
+P0261,L16,C,Picker,Suvarna,164,49,1.78,2024-12-28,2025-07-31,failed,215.0,215,1,failed
+P0262,L16,C,Picker,Rudrani,164,59,2.54,2025-08-01,2025-10-13,failed,73.0,73,1,failed
+P0263,L16,C,Picker,Suvarna,164,56,1.94,2025-10-13,2026-06-21,failed,251.0,251,1,failed
+P0264,L16,C,Picker,Rudrani,164,58,1.94,2026-06-23,,still running,,186,0,censored
+P0265,L16,C,Shuttle box,Suvarna,164,50,1.92,2023-01-26,2023-07-10,failed,165.0,165,1,failed
+P0266,L16,C,Shuttle box,Suvarna,164,51,3.08,2023-07-10,2023-08-30,failed,51.0,51,1,failed
+P0267,L16,C,Shuttle box,Rudrani,164,58,2.74,2023-09-01,2023-12-19,failed,109.0,109,1,failed
+P0268,L16,C,Shuttle box,Suvarna,164,54,2.46,2023-12-21,2024-03-19,failed,89.0,89,1,failed
+P0269,L16,C,Shuttle box,Suvarna,164,49,1.79,2024-03-21,2024-09-17,planned change,180.0,180,0,censored
+P0270,L16,C,Shuttle box,Suvarna,164,50,1.65,2024-09-18,2025-09-16,failed,363.0,363,1,failed
+P0271,L16,C,Shuttle box,Suvarna,164,49,2.4,2025-09-16,2026-01-13,failed,119.0,119,1,failed
+P0272,L16,C,Shuttle box,Rudrani,164,49,1.58,2026-01-15,2026-11-22,planned change,311.0,311,0,censored
+P0273,L16,C,Shuttle box,Suvarna,164,57,2.15,2026-11-22,,still running,,34,0,censored
+P0274,L17,B,Picker,Rudrani,172,60,1.99,2023-02-25,2023-06-10,failed,105.0,105,1,failed
+P0275,L17,B,Picker,Suvarna,172,58,1.95,2023-06-10,2023-08-30,failed,81.0,81,1,failed
+P0276,L17,B,Picker,Rudrani,172,58,2.46,2023-08-30,2023-11-26,failed,88.0,88,1,failed
+P0277,L17,B,Picker,Suvarna,172,52,2.35,2023-11-28,2024-06-13,failed,198.0,198,1,failed
+P0278,L17,B,Picker,Suvarna,172,61,1.6,2024-06-14,2025-01-24,failed,224.0,224,1,failed
+P0279,L17,B,Picker,Suvarna,172,63,1.8,2025-01-25,2025-10-06,failed,254.0,254,1,failed
+P0280,L17,B,Picker,Suvarna,172,56,2.0,2025-10-08,2026-06-14,failed,249.0,249,1,failed
+P0281,L17,B,Picker,Suvarna,172,58,2.77,2026-06-16,2026-08-17,failed,62.0,62,1,failed
+P0282,L17,B,Picker,Suvarna,172,61,1.97,2026-08-17,,still running,,131,0,censored
+P0283,L17,B,Shuttle box,Rudrani,172,55,2.59,2023-02-01,2023-09-24,failed,235.0,235,1,failed
+P0284,L17,B,Shuttle box,Rudrani,172,53,2.78,2023-09-26,2023-12-23,failed,88.0,88,1,failed
+P0285,L17,B,Shuttle box,Suvarna,172,60,1.47,2023-12-23,2024-05-28,failed,157.0,157,1,failed
+P0286,L17,B,Shuttle box,Suvarna,172,58,2.14,2024-05-30,2025-05-23,failed,358.0,358,1,failed
+P0287,L17,B,Shuttle box,Suvarna,172,53,1.54,2025-05-23,2025-12-16,failed,207.0,207,1,failed
+P0288,L17,B,Shuttle box,Suvarna,172,56,1.95,2025-12-17,2026-07-31,planned change,226.0,226,0,censored
+P0289,L17,B,Shuttle box,Suvarna,172,50,1.68,2026-08-01,,still running,,147,0,censored
+P0290,L18,C,Picker,Suvarna,164,58,2.48,2023-02-02,2023-04-19,failed,76.0,76,1,failed
+P0291,L18,C,Picker,Suvarna,164,44,2.46,2023-04-19,2023-09-28,planned change,162.0,162,0,censored
+P0292,L18,C,Picker,Rudrani,164,56,1.83,2023-09-29,2024-04-24,failed,208.0,208,1,failed
+P0293,L18,C,Picker,Suvarna,164,55,1.69,2024-04-26,2024-09-19,failed,146.0,146,1,failed
+P0294,L18,C,Picker,Suvarna,164,54,2.57,2024-09-19,2024-12-20,failed,92.0,92,1,failed
+P0295,L18,C,Picker,Suvarna,164,46,2.19,2024-12-22,2025-06-24,failed,184.0,184,1,failed
+P0296,L18,C,Picker,Suvarna,164,45,2.57,2025-06-25,2025-08-24,failed,60.0,60,1,failed
+P0297,L18,C,Picker,Rudrani,164,52,2.0,2025-08-26,2026-01-12,failed,139.0,139,1,failed
+P0298,L18,C,Picker,Suvarna,164,52,1.98,2026-01-14,2026-04-18,failed,94.0,94,1,failed
+P0299,L18,C,Picker,Rudrani,164,52,2.21,2026-04-18,2026-07-10,failed,83.0,83,1,failed
+P0300,L18,C,Picker,Rudrani,164,57,2.34,2026-07-10,2026-11-03,failed,116.0,116,1,failed
+P0301,L18,C,Picker,Rudrani,164,56,1.89,2026-11-03,,still running,,53,0,censored
+P0302,L18,C,Shuttle box,Suvarna,164,55,2.77,2023-01-02,2023-03-10,failed,67.0,67,1,failed
+P0303,L18,C,Shuttle box,Rudrani,164,49,1.8,2023-03-10,2023-07-01,failed,113.0,113,1,failed
+P0304,L18,C,Shuttle box,Suvarna,164,50,1.9,2023-07-01,2023-11-27,failed,149.0,149,1,failed
+P0305,L18,C,Shuttle box,Suvarna,164,50,2.23,2023-11-29,2024-11-03,failed,340.0,340,1,failed
+P0306,L18,C,Shuttle box,Suvarna,164,54,2.01,2024-11-03,2025-05-30,failed,208.0,208,1,failed
+P0307,L18,C,Shuttle box,Rudrani,164,57,2.13,2025-05-30,2025-09-03,failed,96.0,96,1,failed
+P0308,L18,C,Shuttle box,Suvarna,164,51,1.86,2025-09-03,2026-01-29,failed,148.0,148,1,failed
+P0309,L18,C,Shuttle box,Rudrani,164,55,2.24,2026-01-29,2026-05-10,failed,101.0,101,1,failed
+P0310,L18,C,Shuttle box,Suvarna,164,53,1.27,2026-05-12,,still running,,228,0,censored
+P0311,L19,C,Picker,Suvarna,172,54,2.52,2023-02-11,2023-07-06,failed,145.0,145,1,failed
+P0312,L19,C,Picker,Rudrani,172,51,2.01,2023-07-06,2023-10-30,failed,116.0,116,1,failed
+P0313,L19,C,Picker,Suvarna,172,51,1.98,2023-10-30,2024-05-11,failed,194.0,194,1,failed
+P0315,L19,C,Picker,Suvarna,172,54,1.94,2024-08-10,2024-12-12,failed,124.0,124,1,failed
+P0316,L19,C,Picker,Suvarna,172,49,2.04,2024-12-12,2025-10-16,failed,308.0,308,1,failed
+P0317,L19,C,Picker,Rudrani,172,51,1.97,2025-10-17,2026-01-05,failed,80.0,80,1,failed
+P0318,L19,C,Picker,Rudrani,172,54,2.05,2026-01-05,2026-05-14,failed,129.0,129,1,failed
+P0319,L19,C,Picker,Rudrani,172,54,1.78,2026-05-15,2026-09-29,failed,137.0,137,1,failed
+P0320,L19,C,Picker,Suvarna,172,56,2.83,2026-10-01,,still running,,86,0,censored
+P0321,L19,C,Shuttle box,Suvarna,172,48,2.13,2023-01-10,2023-03-13,failed,62.0,62,1,failed
+P0322,L19,C,Shuttle box,Rudrani,172,58,2.2,2023-03-15,2023-06-14,failed,91.0,91,1,failed
+P0323,L19,C,Shuttle box,Suvarna,172,51,1.46,2023-06-14,2024-04-26,planned change,317.0,317,0,censored
+P0324,L19,C,Shuttle box,Suvarna,172,59,2.1,2024-04-28,2024-06-16,failed,49.0,49,1,failed
+P0326,L19,C,Shuttle box,Suvarna,172,42,2.5,2024-10-11,2024-12-29,failed,79.0,79,1,failed
+P0327,L19,C,Shuttle box,Suvarna,172,59,1.75,2024-12-29,2025-10-26,failed,301.0,301,1,failed
+P0328,L19,C,Shuttle box,Suvarna,172,44,1.87,2025-10-26,2026-08-09,planned change,287.0,287,0,censored
+P0329,L19,C,Shuttle box,Suvarna,172,54,1.75,2026-08-11,,still running,,137,0,censored
+P0330,L20,B,Picker,Suvarna,180,65,1.85,2023-01-14,2023-05-29,failed,135.0,135,1,failed
+P0331,L20,B,Picker,Suvarna,180,52,2.12,2023-05-29,2023-10-10,failed,134.0,134,1,failed
+P0332,L20,B,Picker,Suvarna,180,51,1.72,2023-10-11,2024-04-03,failed,175.0,175,1,failed
+P0333,L20,B,Picker,Suvarna,180,60,1.45,2024-04-03,2024-09-06,failed,156.0,156,1,failed
+P0334,L20,B,Picker,Suvarna,180,54,1.94,2024-09-06,2025-01-25,failed,141.0,141,1,failed
+P0335,L20,B,Picker,Rudrani,180,59,2.2,2025-01-26,2025-04-09,failed,73.0,73,1,failed
+P0336,L20,B,Picker,Rudrani,180,54,2.13,2025-04-09,2025-07-17,failed,99.0,99,1,failed
+P0337,L20,B,Picker,Suvarna,180,58,3.68,2025-07-18,2025-08-16,failed,29.0,29,1,failed
+P0338,L20,B,Picker,Rudrani,180,56,1.64,2025-08-17,2025-12-20,failed,125.0,125,1,failed
+P0339,L20,B,Picker,Suvarna,180,57,2.07,2025-12-20,2026-08-19,failed,242.0,242,1,failed
+P0340,L20,B,Picker,Suvarna,180,56,2.02,2026-08-19,,still running,,129,0,censored
+P0341,L20,B,Shuttle box,Rudrani,180,66,2.45,2023-01-14,2023-05-15,failed,121.0,121,1,failed
+P0342,L20,B,Shuttle box,Suvarna,180,57,2.3,2023-05-15,2024-02-01,failed,262.0,262,1,failed
+P0343,L20,B,Shuttle box,Suvarna,180,53,1.71,2024-02-01,2024-10-28,failed,270.0,270,1,failed
+P0344,L20,B,Shuttle box,Rudrani,180,58,3.67,2024-10-28,2024-11-24,failed,27.0,27,1,failed
+P0345,L20,B,Shuttle box,Suvarna,180,61,1.46,2024-11-25,2025-05-07,failed,163.0,163,1,failed
+P0346,L20,B,Shuttle box,Suvarna,180,52,1.91,2025-05-08,2025-10-13,failed,158.0,158,1,failed
+P0347,L20,B,Shuttle box,Suvarna,180,55,2.56,2025-10-13,2025-12-28,failed,76.0,76,1,failed
+P0348,L20,B,Shuttle box,Rudrani,180,62,1.98,2025-12-30,2026-03-19,failed,79.0,79,1,failed
+P0349,L20,B,Shuttle box,Suvarna,180,64,2.28,2026-03-20,2026-08-27,failed,160.0,160,1,failed
+P0350,L20,B,Shuttle box,Suvarna,180,48,3.69,2026-08-27,2026-10-10,failed,44.0,44,1,failed
+P0351,L20,B,Shuttle box,Suvarna,180,58,1.69,2026-10-10,,still running,,77,0,censored
+P0352,L21,C,Picker,Rudrani,156,49,2.13,2023-01-27,2023-05-13,failed,106.0,106,1,failed
+P0353,L21,C,Picker,Suvarna,156,50,1.85,2023-05-13,2023-10-22,failed,162.0,162,1,failed
+P0354,L21,C,Picker,Suvarna,156,52,2.25,2023-10-22,2024-07-06,failed,258.0,258,1,failed
+P0355,L21,C,Picker,Suvarna,156,49,1.54,2024-07-06,2025-04-28,failed,296.0,296,1,failed
+P0356,L21,C,Picker,Suvarna,156,46,2.37,2025-04-29,2025-10-23,failed,177.0,177,1,failed
+P0357,L21,C,Picker,Suvarna,156,53,1.58,2025-10-25,2026-07-14,failed,262.0,262,1,failed
+P0358,L21,C,Picker,Rudrani,156,60,2.13,2026-07-14,,still running,,165,0,censored
+P0359,L21,C,Shuttle box,Suvarna,156,54,1.91,2023-01-10,2023-06-07,failed,148.0,148,1,failed
+P0360,L21,C,Shuttle box,Suvarna,156,54,1.74,2023-06-09,2024-03-02,planned change,267.0,267,0,censored
+P0361,L21,C,Shuttle box,Suvarna,156,44,2.07,2024-03-02,2024-09-07,planned change,189.0,189,0,censored
+P0362,L21,C,Shuttle box,Suvarna,156,49,1.88,2024-09-07,2024-12-03,failed,87.0,87,1,failed
+P0363,L21,C,Shuttle box,Suvarna,156,46,3.03,2024-12-05,2025-01-24,failed,50.0,50,1,failed
+P0364,L21,C,Shuttle box,Rudrani,156,51,1.81,2025-01-24,2025-07-28,failed,185.0,185,1,failed
+P0365,L21,C,Shuttle box,Rudrani,156,47,2.1,2025-07-30,2025-12-04,failed,127.0,127,1,failed
+P0366,L21,C,Shuttle box,Rudrani,156,47,1.18,2025-12-06,,still running,,385,0,censored
+P0367,L22,B,Picker,Rudrani,156,57,1.69,2023-01-10,2023-05-08,failed,118.0,118,1,failed
+P0368,L22,B,Picker,Suvarna,156,52,1.93,2023-05-08,2023-08-14,failed,98.0,98,1,failed
+P0369,L22,B,Picker,Suvarna,156,57,1.34,2023-08-15,2024-01-29,planned change,167.0,167,0,censored
+P0370,L22,B,Picker,Suvarna,156,57,2.16,2024-01-31,2024-10-27,failed,270.0,270,1,failed
+P0371,L22,B,Picker,Suvarna,156,48,1.92,2024-10-27,2025-03-20,failed,144.0,144,1,failed
+P0372,L22,B,Picker,Rudrani,156,53,1.85,2025-03-20,2025-09-01,failed,165.0,165,1,failed
+P0373,L22,B,Picker,Suvarna,156,55,1.78,2025-09-02,2026-04-03,failed,213.0,213,1,failed
+P0374,L22,B,Picker,Suvarna,156,56,1.8,2026-04-05,2026-08-28,failed,145.0,145,1,failed
+P0375,L22,B,Picker,Suvarna,156,55,2.64,2026-08-30,2026-11-05,failed,67.0,67,1,failed
+P0376,L22,B,Picker,Suvarna,156,57,2.57,2026-11-06,,still running,,50,0,censored
+P0377,L22,B,Shuttle box,Rudrani,156,56,1.76,2023-01-10,2023-09-22,failed,255.0,255,1,failed
+P0378,L22,B,Shuttle box,Suvarna,156,57,1.38,2023-09-24,2024-02-29,failed,158.0,158,1,failed
+P0379,L22,B,Shuttle box,Suvarna,156,61,2.2,2024-02-29,2025-01-12,planned change,318.0,318,0,censored
+P0380,L22,B,Shuttle box,Rudrani,156,60,1.02,2025-01-12,2025-09-09,failed,240.0,240,1,failed
+P0381,L22,B,Shuttle box,Suvarna,156,59,1.85,2025-09-10,2026-04-03,planned change,205.0,205,0,censored
+P0382,L22,B,Shuttle box,Rudrani,156,59,1.69,2026-04-03,,still running,,267,0,censored
+P0383,L23,A,Picker,Rudrani,156,62,1.98,2023-01-27,2023-09-18,failed,234.0,234,1,failed
+P0384,L23,A,Picker,Suvarna,156,73,2.23,2023-09-19,2024-02-24,failed,158.0,158,1,failed
+P0385,L23,A,Picker,Suvarna,156,61,2.3,2024-02-24,2024-06-30,failed,127.0,127,1,failed
+P0386,L23,A,Picker,Suvarna,156,64,1.78,2024-06-30,2024-12-24,failed,177.0,177,1,failed
+P0387,L23,A,Picker,Rudrani,156,62,2.01,2024-12-24,2025-06-12,failed,170.0,170,1,failed
+P0388,L23,A,Picker,Suvarna,156,66,1.93,2025-06-12,2026-02-05,failed,238.0,238,1,failed
+P0389,L23,A,Picker,Suvarna,156,64,1.72,2026-02-05,2026-10-23,failed,260.0,260,1,failed
+P0390,L23,A,Picker,Suvarna,156,62,2.1,2026-10-24,,still running,,63,0,censored
+P0391,L23,A,Shuttle box,Rudrani,156,66,1.94,2023-02-12,2023-05-31,failed,108.0,108,1,failed
+P0392,L23,A,Shuttle box,Rudrani,156,63,2.03,2023-06-02,2023-08-15,failed,74.0,74,1,failed
+P0393,L23,A,Shuttle box,Suvarna,156,65,2.28,2023-08-16,2024-02-09,failed,177.0,177,1,failed
+P0394,L23,A,Shuttle box,Rudrani,156,62,2.05,2024-02-10,2024-09-21,failed,224.0,224,1,failed
+P0395,L23,A,Shuttle box,Suvarna,156,66,2.0,2024-09-22,2025-03-20,failed,179.0,179,1,failed
+P0396,L23,A,Shuttle box,Rudrani,156,74,1.68,2025-03-20,2025-07-21,failed,123.0,123,1,failed
+P0397,L23,A,Shuttle box,Suvarna,156,62,1.75,2025-07-23,2026-02-10,failed,202.0,202,1,failed
+P0398,L23,A,Shuttle box,Suvarna,156,63,1.73,2026-02-11,2026-09-02,failed,203.0,203,1,failed
+P0399,L23,A,Shuttle box,Rudrani,156,56,2.39,2026-09-02,,still running,,115,0,censored
+P0400,L24,C,Picker,Suvarna,148,48,2.42,2023-01-06,2023-08-26,failed,232.0,232,1,failed
+P0401,L24,C,Picker,Suvarna,148,43,2.05,2023-08-26,2023-12-05,failed,101.0,101,1,failed
+P0402,L24,C,Picker,Suvarna,148,53,1.7,2023-12-07,2024-05-12,failed,157.0,157,1,failed
+P0403,L24,C,Picker,Suvarna,148,46,2.15,2024-05-12,2024-11-19,failed,191.0,191,1,failed
+P0404,L24,C,Picker,Suvarna,148,50,2.22,2024-11-19,2025-05-30,failed,192.0,192,1,failed
+P0405,L24,C,Picker,Rudrani,148,54,3.88,2025-05-30,2025-06-29,failed,30.0,30,1,failed
+P0406,L24,C,Picker,Suvarna,148,49,1.99,2025-06-30,2025-11-08,failed,131.0,131,1,failed
+P0407,L24,C,Picker,Suvarna,148,51,1.75,2025-11-08,2026-04-07,failed,150.0,150,1,failed
+P0408,L24,C,Picker,Suvarna,148,51,2.42,2026-04-08,2026-09-14,failed,159.0,159,1,failed
+P0409,L24,C,Picker,Suvarna,148,44,1.05,2026-09-15,,still running,,102,0,censored
+P0410,L24,C,Shuttle box,Suvarna,148,55,2.49,2023-01-25,2023-03-28,failed,62.0,62,1,failed
+P0411,L24,C,Shuttle box,Rudrani,148,53,2.48,2023-03-28,2023-07-05,failed,99.0,99,1,failed
+P0413,L24,C,Shuttle box,Rudrani,148,54,1.92,2024-01-17,2024-08-02,planned change,198.0,198,0,censored
+P0414,L24,C,Shuttle box,Suvarna,148,37,1.71,2024-08-04,2025-01-06,failed,155.0,155,1,failed
+P0415,L24,C,Shuttle box,Rudrani,148,54,2.58,2025-01-07,2025-04-11,failed,94.0,94,1,failed
+P0416,L24,C,Shuttle box,Suvarna,148,49,1.59,2025-04-11,2025-12-03,planned change,236.0,236,0,censored
+P0417,L24,C,Shuttle box,Rudrani,148,58,2.44,2025-12-05,2026-05-02,failed,148.0,148,1,failed
+P0418,L24,C,Shuttle box,Suvarna,148,51,3.23,2026-05-03,2026-06-02,failed,30.0,30,1,failed
+P0419,L24,C,Shuttle box,Suvarna,148,54,2.18,2026-06-02,2026-09-02,failed,92.0,92,1,failed
+P0420,L24,C,Shuttle box,Rudrani,148,58,3.04,2026-09-02,2026-10-26,failed,54.0,54,1,failed
+P0421,L24,C,Shuttle box,Suvarna,148,60,2.7,2026-10-27,,still running,,60,0,censored
+P0422,L25,B,Picker,Suvarna,180,60,1.81,2023-02-17,2023-05-29,failed,101.0,101,1,failed
+P0423,L25,B,Picker,Rudrani,180,60,1.85,2023-05-29,2023-08-18,failed,81.0,81,1,failed
+P0424,L25,B,Picker,Suvarna,180,65,1.96,2023-08-18,2024-03-13,failed,208.0,208,1,failed
+P0425,L25,B,Picker,Suvarna,180,58,2.01,2024-03-13,2024-10-15,failed,216.0,216,1,failed
+P0426,L25,B,Picker,Suvarna,180,57,2.22,2024-10-15,2025-01-17,failed,94.0,94,1,failed
+P0427,L25,B,Picker,Suvarna,180,59,1.87,2025-01-19,2025-04-24,failed,95.0,95,1,failed
+P0428,L25,B,Picker,Rudrani,180,59,2.55,2025-04-25,2025-07-31,failed,97.0,97,1,failed
+P0429,L25,B,Picker,Rudrani,180,56,2.38,2025-07-31,2025-09-23,failed,54.0,54,1,failed
+P0431,L25,B,Picker,Suvarna,180,58,2.68,2026-02-26,2026-06-23,failed,117.0,117,1,failed
+P0432,L25,B,Picker,Rudrani,180,64,2.05,2026-06-24,,still running,,185,0,censored
+P0433,L25,B,Shuttle box,Rudrani,180,59,2.02,2023-02-26,2023-10-19,failed,235.0,235,1,failed
+P0434,L25,B,Shuttle box,Rudrani,180,65,2.31,2023-10-19,2024-02-26,failed,130.0,130,1,failed
+P0435,L25,B,Shuttle box,Suvarna,180,61,2.14,2024-02-27,2024-06-22,failed,116.0,116,1,failed
+P0436,L25,B,Shuttle box,Suvarna,180,59,1.9,2024-06-22,2024-11-27,failed,158.0,158,1,failed
+P0437,L25,B,Shuttle box,Suvarna,180,61,1.77,2024-11-27,2025-06-02,planned change,187.0,187,0,censored
+P0438,L25,B,Shuttle box,Rudrani,180,56,3.6,2025-06-04,2025-06-28,failed,24.0,24,1,failed
+P0439,L25,B,Shuttle box,Suvarna,180,55,2.72,2025-06-28,2026-02-11,failed,228.0,228,1,failed
+P0440,L25,B,Shuttle box,Rudrani,180,53,1.51,2026-02-11,2026-09-23,failed,224.0,224,1,failed
+P0441,L25,B,Shuttle box,Rudrani,180,59,2.11,2026-09-23,2026-11-29,failed,67.0,67,1,failed
+P0442,L25,B,Shuttle box,Suvarna,180,53,1.65,2026-11-29,,still running,,27,0,censored
+P0443,L26,A,Picker,Suvarna,164,69,2.15,2023-03-03,2023-05-04,failed,62.0,62,1,failed
+P0444,L26,A,Picker,Suvarna,164,60,2.04,2023-05-06,2024-01-26,failed,265.0,265,1,failed
+P0445,L26,A,Picker,Suvarna,164,71,2.39,2024-01-26,2024-05-12,failed,107.0,107,1,failed
+P0446,L26,A,Picker,Suvarna,164,62,2.21,2024-05-13,2024-08-12,failed,91.0,91,1,failed
+P0447,L26,A,Picker,Suvarna,164,69,1.49,2024-08-13,2025-05-09,failed,269.0,269,1,failed
+P0448,L26,A,Picker,Rudrani,164,65,2.17,2025-05-09,2025-10-14,failed,158.0,158,1,failed
+P0449,L26,A,Picker,Suvarna,164,66,2.45,2025-10-14,2026-02-05,failed,114.0,114,1,failed
+P0451,L26,A,Picker,Suvarna,164,68,0.82,2026-08-18,,still running,,130,0,censored
+P0452,L26,A,Shuttle box,Suvarna,164,61,1.56,2023-02-11,2023-07-21,failed,160.0,160,1,failed
+P0453,L26,A,Shuttle box,Rudrani,164,64,1.11,2023-07-23,2023-12-07,failed,137.0,137,1,failed
+P0454,L26,A,Shuttle box,Suvarna,164,69,1.95,2023-12-07,2024-07-27,failed,233.0,233,1,failed
+P0455,L26,A,Shuttle box,Rudrani,164,67,2.02,2024-07-27,2025-01-19,failed,176.0,176,1,failed
+P0456,L26,A,Shuttle box,Rudrani,164,63,2.13,2025-01-21,2025-10-13,failed,265.0,265,1,failed
+P0457,L26,A,Shuttle box,Suvarna,164,61,1.47,2025-10-15,2026-08-08,failed,297.0,297,1,failed
+P0458,L26,A,Shuttle box,Rudrani,164,64,2.19,2026-08-08,2026-11-24,failed,108.0,108,1,failed
+P0459,L26,A,Shuttle box,Suvarna,164,68,4.09,2026-11-24,,still running,,32,0,censored
+P0460,L27,B,Picker,Suvarna,148,59,2.19,2023-02-23,2023-10-27,failed,246.0,246,1,failed
+P0461,L27,B,Picker,Suvarna,148,54,2.57,2023-10-27,2024-11-12,failed,382.0,382,1,failed
+P0462,L27,B,Picker,Suvarna,148,65,2.26,2024-11-12,2025-05-07,failed,176.0,176,1,failed
+P0463,L27,B,Picker,Rudrani,148,58,2.4,2025-05-07,2026-01-28,failed,266.0,266,1,failed
+P0464,L27,B,Picker,Suvarna,148,64,2.52,2026-01-29,2026-05-14,failed,105.0,105,1,failed
+P0465,L27,B,Picker,Suvarna,148,59,2.07,2026-05-15,2026-10-27,failed,165.0,165,1,failed
+P0466,L27,B,Picker,Suvarna,148,62,1.95,2026-10-27,,still running,,60,0,censored
+P0467,L27,B,Shuttle box,Suvarna,148,58,1.06,2023-01-17,2024-08-06,failed,567.0,567,1,failed
+P0468,L27,B,Shuttle box,Suvarna,148,55,1.58,2024-08-08,2025-06-28,planned change,324.0,324,0,censored
+P0469,L27,B,Shuttle box,Rudrani,148,61,2.71,2025-06-29,2025-12-27,failed,181.0,181,1,failed
+P0470,L27,B,Shuttle box,Suvarna,148,54,2.23,2025-12-28,2026-04-14,failed,107.0,107,1,failed
+P0471,L27,B,Shuttle box,Suvarna,148,57,2.99,2026-04-14,2026-05-18,failed,34.0,34,1,failed
+P0472,L27,B,Shuttle box,Suvarna,148,62,1.32,2026-05-18,,still running,,222,0,censored
+P0473,L28,C,Picker,Suvarna,172,57,1.54,2023-02-24,2023-09-10,failed,198.0,198,1,failed
+P0474,L28,C,Picker,Suvarna,172,48,2.2,2023-09-10,2023-11-19,failed,70.0,70,1,failed
+P0475,L28,C,Picker,Suvarna,172,54,2.36,2023-11-19,2024-04-17,failed,150.0,150,1,failed
+P0476,L28,C,Picker,Rudrani,172,44,2.12,2024-04-17,2024-07-11,failed,85.0,85,1,failed
+P0477,L28,C,Picker,Rudrani,172,53,2.36,2024-07-12,2024-08-23,failed,42.0,42,1,failed
+P0478,L28,C,Picker,Rudrani,172,55,1.99,2024-08-23,2024-11-29,failed,98.0,98,1,failed
+P0479,L28,C,Picker,Suvarna,172,45,1.39,2024-12-01,2025-09-11,failed,284.0,284,1,failed
+P0480,L28,C,Picker,Suvarna,172,54,2.27,2025-09-13,2026-04-10,failed,209.0,209,1,failed
+P0481,L28,C,Picker,Rudrani,172,59,2.01,2026-04-10,2026-07-18,failed,99.0,99,1,failed
+P0482,L28,C,Picker,Suvarna,172,45,2.82,2026-07-18,2026-10-15,failed,89.0,89,1,failed
+P0483,L28,C,Picker,Rudrani,172,53,2.09,2026-10-15,,still running,,72,0,censored
+P0484,L28,C,Shuttle box,Suvarna,172,52,2.32,2023-02-18,2023-10-07,failed,231.0,231,1,failed
+P0485,L28,C,Shuttle box,Suvarna,172,61,2.3,2023-10-08,2024-04-26,failed,201.0,201,1,failed
+P0486,L28,C,Shuttle box,Suvarna,172,51,1.67,2024-04-26,2024-11-29,failed,217.0,217,1,failed
+P0487,L28,C,Shuttle box,Suvarna,172,56,1.89,2024-11-30,2025-10-08,failed,312.0,312,1,failed
+P0488,L28,C,Shuttle box,Suvarna,172,52,1.73,2025-10-10,2026-08-15,failed,309.0,309,1,failed
+P0489,L28,C,Shuttle box,Rudrani,172,56,1.7,2026-08-15,,still running,,133,0,censored
+P0490,L29,A,Picker,Rudrani,172,66,2.88,2023-03-03,2023-05-13,failed,71.0,71,1,failed
+P0491,L29,A,Picker,Rudrani,172,57,2.59,2023-05-15,2023-06-27,failed,43.0,43,1,failed
+P0492,L29,A,Picker,Suvarna,172,62,1.97,2023-06-29,2024-02-03,failed,219.0,219,1,failed
+P0493,L29,A,Picker,Suvarna,172,65,2.27,2024-02-03,2024-06-29,failed,147.0,147,1,failed
+P0494,L29,A,Picker,Rudrani,172,63,2.47,2024-06-29,2024-09-19,failed,82.0,82,1,failed
+P0495,L29,A,Picker,Rudrani,172,62,1.82,2024-09-20,2025-01-27,failed,129.0,129,1,failed
+P0496,L29,A,Picker,Suvarna,172,57,1.56,2025-01-28,2025-08-26,failed,210.0,210,1,failed
+P0497,L29,A,Picker,Rudrani,172,71,2.18,2025-08-26,2025-11-25,failed,91.0,91,1,failed
+P0498,L29,A,Picker,Rudrani,172,64,2.48,2025-11-26,2026-02-19,failed,85.0,85,1,failed
+P0499,L29,A,Picker,Suvarna,172,65,1.77,2026-02-19,2026-07-01,failed,132.0,132,1,failed
+P0500,L29,A,Picker,Suvarna,172,71,1.88,2026-07-03,2026-11-18,failed,138.0,138,1,failed
+P0501,L29,A,Picker,Rudrani,172,60,2.17,2026-11-19,,still running,,37,0,censored
+P0502,L29,A,Shuttle box,Rudrani,172,65,2.46,2023-03-02,2023-05-20,failed,79.0,79,1,failed
+P0503,L29,A,Shuttle box,Rudrani,172,66,1.91,2023-05-20,2023-07-24,failed,65.0,65,1,failed
+P0504,L29,A,Shuttle box,Rudrani,172,71,2.2,2023-07-24,2023-10-26,failed,94.0,94,1,failed
+P0505,L29,A,Shuttle box,Rudrani,172,60,2.18,2023-10-26,2024-08-10,failed,289.0,289,1,failed
+P0506,L29,A,Shuttle box,Rudrani,172,67,1.63,2024-08-11,2025-03-12,failed,213.0,213,1,failed
+P0507,L29,A,Shuttle box,Rudrani,172,62,1.35,2025-03-14,2025-08-23,planned change,162.0,162,0,censored
+P0508,L29,A,Shuttle box,Suvarna,172,70,2.05,2025-08-25,2026-02-02,failed,161.0,161,1,failed
+P0509,L29,A,Shuttle box,Suvarna,172,59,2.12,2026-02-02,2026-07-03,failed,151.0,151,1,failed
+P0510,L29,A,Shuttle box,Suvarna,172,64,11.0,2026-07-05,2026-07-11,failed,6.0,6,1,failed
+P0511,L29,A,Shuttle box,Suvarna,172,63,2.21,2026-07-12,,still running,,167,0,censored
+P0512,L30,A,Picker,Suvarna,148,70,1.95,2023-01-20,2023-07-27,failed,188.0,188,1,failed
+P0513,L30,A,Picker,Suvarna,148,66,2.42,2023-07-27,2023-09-23,failed,58.0,58,1,failed
+P0514,L30,A,Picker,Suvarna,148,60,1.52,2023-09-23,2024-10-08,failed,381.0,381,1,failed
+P0516,L30,A,Picker,Suvarna,148,72,1.72,2025-04-23,2025-11-08,failed,199.0,199,1,failed
+P0517,L30,A,Picker,Suvarna,148,68,1.95,2025-11-10,2026-05-12,planned change,183.0,183,0,censored
+P0518,L30,A,Picker,Suvarna,148,63,1.87,2026-05-13,,still running,,227,0,censored
+P0519,L30,A,Shuttle box,Rudrani,148,65,1.86,2023-02-26,2023-10-21,failed,237.0,237,1,failed
+P0520,L30,A,Shuttle box,Rudrani,148,67,1.75,2023-10-21,2024-03-13,failed,144.0,144,1,failed
+P0521,L30,A,Shuttle box,Suvarna,148,64,1.7,2024-03-14,2025-02-17,failed,340.0,340,1,failed
+P0522,L30,A,Shuttle box,Rudrani,148,66,2.06,2025-02-19,2025-05-18,failed,88.0,88,1,failed
+P0523,L30,A,Shuttle box,Rudrani,148,62,3.48,2025-05-18,2025-07-03,failed,46.0,46,1,failed
+P0524,L30,A,Shuttle box,Suvarna,148,71,1.39,2025-07-05,2026-07-26,failed,386.0,386,1,failed
+P0525,L30,A,Shuttle box,Suvarna,148,60,1.96,2026-07-26,,still running,,153,0,censored
+P0526,L31,B,Picker,Suvarna,164,67,2.67,2023-02-23,2023-04-15,failed,51.0,51,1,failed
+P0527,L31,B,Picker,Rudrani,164,58,2.17,2023-04-15,2023-07-15,failed,91.0,91,1,failed
+P0528,L31,B,Picker,Rudrani,164,59,1.64,2023-07-16,2024-01-12,failed,180.0,180,1,failed
+P0529,L31,B,Picker,Suvarna,164,52,2.01,2024-01-13,2024-07-06,failed,175.0,175,1,failed
+P0530,L31,B,Picker,Rudrani,164,64,2.47,2024-07-06,2024-09-23,failed,79.0,79,1,failed
+P0531,L31,B,Picker,Suvarna,164,59,1.45,2024-09-25,2025-04-09,failed,196.0,196,1,failed
+P0532,L31,B,Picker,Rudrani,164,58,2.77,2025-04-09,2025-06-09,failed,61.0,61,1,failed
+P0533,L31,B,Picker,Suvarna,164,60,4.22,2025-06-10,2025-07-02,failed,22.0,22,1,failed
+P0534,L31,B,Picker,Suvarna,164,65,2.29,2025-07-04,2025-10-28,failed,116.0,116,1,failed
+P0535,L31,B,Picker,Suvarna,164,55,2.4,2025-10-28,2026-03-22,failed,145.0,145,1,failed
+P0536,L31,B,Picker,Rudrani,164,59,2.42,2026-03-23,2026-05-30,failed,68.0,68,1,failed
+P0537,L31,B,Picker,Rudrani,164,68,2.13,2026-05-30,2026-08-10,failed,72.0,72,1,failed
+P0538,L31,B,Picker,Suvarna,164,61,1.74,2026-08-10,2026-11-15,failed,97.0,97,1,failed
+P0539,L31,B,Picker,Suvarna,164,61,2.08,2026-11-17,,still running,,39,0,censored
+P0540,L31,B,Shuttle box,Suvarna,164,52,1.34,2023-02-20,2023-12-18,failed,301.0,301,1,failed
+P0541,L31,B,Shuttle box,Rudrani,164,57,1.8,2023-12-18,2024-03-28,failed,101.0,101,1,failed
+P0542,L31,B,Shuttle box,Suvarna,164,64,1.22,2024-03-30,2025-01-16,planned change,292.0,292,0,censored
+P0543,L31,B,Shuttle box,Rudrani,164,58,2.01,2025-01-16,2025-10-11,failed,268.0,268,1,failed
+P0544,L31,B,Shuttle box,Rudrani,164,61,2.34,2025-10-13,2026-01-26,failed,105.0,105,1,failed
+P0545,L31,B,Shuttle box,Suvarna,164,61,2.36,2026-01-26,2026-07-07,failed,162.0,162,1,failed
+P0546,L31,B,Shuttle box,Rudrani,164,56,1.99,2026-07-07,,still running,,172,0,censored
+P0547,L32,B,Picker,Suvarna,164,58,1.61,2023-02-17,2023-08-09,planned change,173.0,173,0,censored
+P0548,L32,B,Picker,Suvarna,164,57,2.34,2023-08-11,2023-11-25,failed,106.0,106,1,failed
+P0549,L32,B,Picker,Rudrani,164,59,1.53,2023-11-25,2024-05-15,failed,172.0,172,1,failed
+P0550,L32,B,Picker,Suvarna,164,58,1.88,2024-05-15,2024-10-10,failed,148.0,148,1,failed
+P0551,L32,B,Picker,Suvarna,164,51,2.65,2024-10-10,2025-01-05,failed,87.0,87,1,failed
+P0552,L32,B,Picker,Rudrani,164,56,4.14,2025-01-05,2025-01-25,failed,20.0,20,1,failed
+P0553,L32,B,Picker,Rudrani,164,58,2.26,2025-01-25,2025-06-15,failed,141.0,141,1,failed
+P0554,L32,B,Picker,Rudrani,164,66,2.0,2025-06-16,2025-10-06,failed,112.0,112,1,failed
+P0555,L32,B,Picker,Suvarna,164,66,2.04,2025-10-07,2026-03-25,failed,169.0,169,1,failed
+P0556,L32,B,Picker,Rudrani,164,62,1.89,2026-03-25,2026-10-11,failed,200.0,200,1,failed
+P0557,L32,B,Picker,Suvarna,164,54,1.49,2026-10-12,,still running,,75,0,censored
+P0558,L32,B,Shuttle box,Suvarna,164,61,1.47,2023-02-25,2023-09-13,planned change,200.0,200,0,censored
+P0559,L32,B,Shuttle box,Suvarna,164,57,2.49,2023-09-13,2024-03-03,failed,172.0,172,1,failed
+P0560,L32,B,Shuttle box,Suvarna,164,58,1.54,2024-03-05,2024-10-02,failed,211.0,211,1,failed
+P0561,L32,B,Shuttle box,Suvarna,164,53,2.42,2024-10-02,2025-02-07,failed,128.0,128,1,failed
+P0562,L32,B,Shuttle box,Suvarna,164,53,1.41,2025-02-07,2026-02-14,failed,372.0,372,1,failed
+P0563,L32,B,Shuttle box,Rudrani,164,57,1.93,2026-02-16,2026-09-23,failed,219.0,219,1,failed
+P0564,L32,B,Shuttle box,Suvarna,164,62,1.58,2026-09-23,,still running,,94,0,censored
+P0565,L33,C,Picker,Rudrani,164,52,1.77,2023-01-25,2023-07-05,failed,161.0,161,1,failed
+P0566,L33,C,Picker,Rudrani,164,50,2.21,2023-07-06,2023-11-22,failed,139.0,139,1,failed
+P0567,L33,C,Picker,Rudrani,164,44,2.66,2023-11-23,2024-01-17,failed,55.0,55,1,failed
+P0568,L33,C,Picker,Rudrani,164,51,2.12,2024-01-17,2024-07-31,failed,196.0,196,1,failed
+P0569,L33,C,Picker,Suvarna,164,54,2.04,2024-07-31,2025-01-22,failed,175.0,175,1,failed
+P0570,L33,C,Picker,Rudrani,164,49,2.03,2025-01-23,2025-07-05,failed,163.0,163,1,failed
+P0571,L33,C,Picker,Rudrani,164,59,2.38,2025-07-06,2025-10-13,failed,99.0,99,1,failed
+P0572,L33,C,Picker,Rudrani,164,53,1.92,2025-10-14,2026-02-10,failed,119.0,119,1,failed
+P0573,L33,C,Picker,Rudrani,164,56,1.78,2026-02-10,2026-05-12,failed,91.0,91,1,failed
+P0574,L33,C,Picker,Rudrani,164,54,1.54,2026-05-14,,still running,,226,0,censored
+P0575,L33,C,Shuttle box,Suvarna,164,55,1.7,2023-02-02,2023-11-24,failed,295.0,295,1,failed
+P0576,L33,C,Shuttle box,Suvarna,164,50,1.47,2023-11-25,2024-04-18,failed,145.0,145,1,failed
+P0577,L33,C,Shuttle box,Suvarna,164,55,2.07,2024-04-18,2024-12-23,failed,249.0,249,1,failed
+P0578,L33,C,Shuttle box,Suvarna,164,52,1.93,2024-12-25,2025-05-05,failed,131.0,131,1,failed
+P0579,L33,C,Shuttle box,Rudrani,164,54,1.99,2025-05-06,2026-02-20,failed,290.0,290,1,failed
+P0580,L33,C,Shuttle box,Suvarna,164,51,1.72,2026-02-20,,still running,,309,0,censored
+P0581,L34,C,Picker,Rudrani,148,52,2.49,2023-02-19,2023-05-27,failed,97.0,97,1,failed
+P0582,L34,C,Picker,Suvarna,148,47,1.36,2023-05-27,2024-01-14,failed,232.0,232,1,failed
+P0583,L34,C,Picker,Rudrani,148,53,2.2,2024-01-14,2024-07-05,failed,173.0,173,1,failed
+P0584,L34,C,Picker,Suvarna,148,56,1.6,2024-07-06,2025-02-12,failed,221.0,221,1,failed
+P0585,L34,C,Picker,Suvarna,148,55,2.5,2025-02-13,2025-04-26,failed,72.0,72,1,failed
+P0586,L34,C,Picker,Rudrani,148,43,2.43,2025-04-26,2025-08-16,failed,112.0,112,1,failed
+P0587,L34,C,Picker,Rudrani,148,54,2.0,2025-08-17,2026-01-15,failed,151.0,151,1,failed
+P0588,L34,C,Picker,Suvarna,148,48,2.32,2026-01-15,2026-05-02,failed,107.0,107,1,failed
+P0589,L34,C,Picker,Suvarna,148,58,1.62,2026-05-02,,still running,,238,0,censored
+P0590,L34,C,Shuttle box,Rudrani,148,52,2.32,2023-02-12,2023-10-25,failed,255.0,255,1,failed
+P0591,L34,C,Shuttle box,Rudrani,148,48,1.83,2023-10-26,2024-05-08,planned change,195.0,195,0,censored
+P0592,L34,C,Shuttle box,Rudrani,148,46,1.6,2024-05-08,2025-04-29,failed,356.0,356,1,failed
+P0593,L34,C,Shuttle box,Rudrani,148,63,2.0,2025-04-30,2026-02-15,failed,291.0,291,1,failed
+P0594,L34,C,Shuttle box,Rudrani,148,54,2.04,2026-02-15,2026-07-17,failed,152.0,152,1,failed
+P0595,L34,C,Shuttle box,Suvarna,148,61,2.41,2026-07-18,,still running,,161,0,censored
+P0596,L35,C,Picker,Suvarna,180,50,1.87,2023-01-20,2023-07-16,failed,177.0,177,1,failed
+P0597,L35,C,Picker,Rudrani,180,54,1.84,2023-07-18,2023-11-22,failed,127.0,127,1,failed
+P0598,L35,C,Picker,Rudrani,180,59,2.56,2023-11-22,2024-04-23,failed,153.0,153,1,failed
+P0599,L35,C,Picker,Rudrani,180,54,2.82,2024-04-25,2024-06-29,failed,65.0,65,1,failed
+P0600,L35,C,Picker,Suvarna,180,58,2.1,2024-06-30,2025-02-20,planned change,235.0,235,0,censored
+P0601,L35,C,Picker,Suvarna,180,58,2.42,2025-02-20,2025-05-18,failed,87.0,87,1,failed
+P0602,L35,C,Picker,Suvarna,180,56,2.23,2025-05-18,2025-09-11,failed,116.0,116,1,failed
+P0603,L35,C,Picker,Rudrani,180,53,2.29,2025-09-11,2025-12-02,failed,82.0,82,1,failed
+P0604,L35,C,Picker,Suvarna,180,57,2.41,2025-12-02,2026-06-15,failed,195.0,195,1,failed
+P0605,L35,C,Picker,Suvarna,180,52,2.72,2026-06-16,2026-09-21,failed,97.0,97,1,failed
+P0606,L35,C,Picker,Suvarna,180,54,1.81,2026-09-21,,still running,,96,0,censored
+P0607,L35,C,Shuttle box,Suvarna,180,56,1.88,2023-01-14,2023-05-07,failed,113.0,113,1,failed
+P0608,L35,C,Shuttle box,Rudrani,180,52,1.88,2023-05-07,2023-12-18,failed,225.0,225,1,failed
+P0609,L35,C,Shuttle box,Suvarna,180,52,1.66,2023-12-18,2025-06-16,failed,546.0,546,1,failed
+P0610,L35,C,Shuttle box,Suvarna,180,59,2.03,2025-06-16,2025-10-28,failed,134.0,134,1,failed
+P0611,L35,C,Shuttle box,Suvarna,180,53,2.11,2025-10-28,2026-06-10,failed,225.0,225,1,failed
+P0612,L35,C,Shuttle box,Suvarna,180,60,1.64,2026-06-11,2026-10-28,failed,139.0,139,1,failed
+P0613,L35,C,Shuttle box,Rudrani,180,49,1.92,2026-10-28,,still running,,59,0,censored
+P0614,L36,C,Picker,Suvarna,148,47,1.6,2023-02-13,2023-10-29,failed,258.0,258,1,failed
+P0616,L36,C,Picker,Suvarna,148,45,1.79,2024-04-14,2024-10-04,failed,173.0,173,1,failed
+P0617,L36,C,Picker,Rudrani,148,53,1.77,2024-10-04,2025-03-05,failed,152.0,152,1,failed
+P0618,L36,C,Picker,Suvarna,148,54,1.85,2025-03-05,2025-07-25,failed,142.0,142,1,failed
+P0619,L36,C,Picker,Suvarna,148,54,2.12,2025-07-27,2026-07-03,failed,341.0,341,1,failed
+P0620,L36,C,Picker,Suvarna,148,49,1.69,2026-07-03,,still running,,176,0,censored
+P0621,L36,C,Shuttle box,Suvarna,148,46,3.02,2023-02-02,2023-03-19,failed,45.0,45,1,failed
+P0622,L36,C,Shuttle box,Rudrani,148,44,1.3,2023-03-19,2023-11-12,failed,238.0,238,1,failed
+P0623,L36,C,Shuttle box,Rudrani,148,44,1.42,2023-11-12,2024-06-05,failed,206.0,206,1,failed
+P0624,L36,C,Shuttle box,Rudrani,148,52,2.26,2024-06-05,2024-08-06,failed,62.0,62,1,failed
+P0625,L36,C,Shuttle box,Rudrani,148,48,1.96,2024-08-06,2025-02-27,failed,205.0,205,1,failed
+P0626,L36,C,Shuttle box,Rudrani,148,60,1.75,2025-02-28,2025-08-24,failed,177.0,177,1,failed
+P0627,L36,C,Shuttle box,Suvarna,148,51,1.72,2025-08-24,2026-03-27,failed,215.0,215,1,failed
+P0628,L36,C,Shuttle box,Suvarna,148,46,1.96,2026-03-29,2026-10-26,planned change,211.0,211,0,censored
+P0629,L36,C,Shuttle box,Suvarna,148,55,1.96,2026-10-26,,still running,,61,0,censored
+P0630,L37,B,Picker,Rudrani,180,59,2.86,2023-01-28,2023-03-10,failed,41.0,41,1,failed
+P0631,L37,B,Picker,Rudrani,180,56,1.89,2023-03-10,2023-09-26,failed,200.0,200,1,failed
+P0632,L37,B,Picker,Suvarna,180,58,1.66,2023-09-26,2024-02-23,failed,150.0,150,1,failed
+P0633,L37,B,Picker,Suvarna,180,52,2.28,2024-02-25,2024-05-08,failed,73.0,73,1,failed
+P0634,L37,B,Picker,Suvarna,180,54,1.77,2024-05-08,2024-11-06,failed,182.0,182,1,failed
+P0635,L37,B,Picker,Rudrani,180,61,2.87,2024-11-06,2024-12-17,failed,41.0,41,1,failed
+P0636,L37,B,Picker,Rudrani,180,62,2.22,2024-12-17,2025-04-14,failed,118.0,118,1,failed
+P0637,L37,B,Picker,Rudrani,180,57,2.28,2025-04-14,2025-07-08,failed,85.0,85,1,failed
+P0638,L37,B,Picker,Suvarna,180,51,1.81,2025-07-08,2026-02-10,planned change,217.0,217,0,censored
+P0639,L37,B,Picker,Rudrani,180,58,3.11,2026-02-10,2026-04-04,failed,53.0,53,1,failed
+P0640,L37,B,Picker,Suvarna,180,58,1.44,2026-04-04,,still running,,266,0,censored
+P0641,L37,B,Shuttle box,Rudrani,180,53,0.67,2023-01-07,2023-09-22,planned change,258.0,258,0,censored
+P0642,L37,B,Shuttle box,Suvarna,180,58,1.98,2023-09-22,2024-07-01,failed,283.0,283,1,failed
+P0643,L37,B,Shuttle box,Suvarna,180,58,1.87,2024-07-03,2024-10-19,failed,108.0,108,1,failed
+P0644,L37,B,Shuttle box,Suvarna,180,56,1.7,2024-10-19,2025-07-13,planned change,267.0,267,0,censored
+P0645,L37,B,Shuttle box,Rudrani,180,55,2.38,2025-07-13,2025-10-31,failed,110.0,110,1,failed
+P0646,L37,B,Shuttle box,Suvarna,180,58,1.58,2025-10-31,2026-04-12,failed,163.0,163,1,failed
+P0647,L37,B,Shuttle box,Suvarna,180,63,1.79,2026-04-12,,still running,,258,0,censored
+P0648,L38,A,Picker,Suvarna,148,63,2.28,2023-02-09,2023-04-28,failed,78.0,78,1,failed
+P0649,L38,A,Picker,Suvarna,148,62,1.94,2023-04-29,2023-11-30,failed,215.0,215,1,failed
+P0650,L38,A,Picker,Rudrani,148,63,2.03,2023-11-30,2024-04-24,failed,146.0,146,1,failed
+P0651,L38,A,Picker,Suvarna,148,66,1.84,2024-04-25,2024-10-01,failed,159.0,159,1,failed
+P0652,L38,A,Picker,Suvarna,148,59,1.68,2024-10-03,2025-02-09,failed,129.0,129,1,failed
+P0653,L38,A,Picker,Rudrani,148,68,2.24,2025-02-09,2025-04-24,failed,74.0,74,1,failed
+P0654,L38,A,Picker,Rudrani,148,66,1.45,2025-04-24,2025-10-22,failed,181.0,181,1,failed
+P0655,L38,A,Picker,Suvarna,148,64,1.96,2025-10-23,2026-04-28,failed,187.0,187,1,failed
+P0656,L38,A,Picker,Rudrani,148,65,2.23,2026-04-28,2026-08-16,failed,110.0,110,1,failed
+P0657,L38,A,Picker,Suvarna,148,66,1.58,2026-08-16,,still running,,132,0,censored
+P0658,L38,A,Shuttle box,Suvarna,148,61,1.86,2023-01-27,2024-01-12,failed,350.0,350,1,failed
+P0659,L38,A,Shuttle box,Rudrani,148,67,1.95,2024-01-12,2024-10-11,failed,273.0,273,1,failed
+P0660,L38,A,Shuttle box,Rudrani,148,66,2.01,2024-10-12,2025-03-12,failed,151.0,151,1,failed
+P0661,L38,A,Shuttle box,Rudrani,148,66,1.67,2025-03-12,2025-08-03,failed,144.0,144,1,failed
+P0662,L38,A,Shuttle box,Rudrani,148,64,2.24,2025-08-03,2025-10-20,failed,78.0,78,1,failed
+P0663,L38,A,Shuttle box,Rudrani,148,63,2.41,2025-10-20,2026-08-17,failed,301.0,301,1,failed
+P0664,L38,A,Shuttle box,Rudrani,148,62,2.58,2026-08-17,2026-11-19,failed,94.0,94,1,failed
+P0665,L38,A,Shuttle box,Suvarna,148,59,2.42,2026-11-21,,still running,,35,0,censored
+P0666,L39,B,Picker,Suvarna,180,61,2.5,2023-01-07,2023-05-10,failed,123.0,123,1,failed
+P0667,L39,B,Picker,Suvarna,180,53,2.23,2023-05-11,2023-08-25,failed,106.0,106,1,failed
+P0668,L39,B,Picker,Rudrani,180,59,2.28,2023-08-25,2023-12-27,failed,124.0,124,1,failed
+P0669,L39,B,Picker,Rudrani,180,56,3.45,2023-12-27,2024-01-27,failed,31.0,31,1,failed
+P0670,L39,B,Picker,Rudrani,180,56,2.06,2024-01-28,2024-05-03,failed,96.0,96,1,failed
+P0671,L39,B,Picker,Suvarna,180,58,1.91,2024-05-03,2024-12-06,failed,217.0,217,1,failed
+P0672,L39,B,Picker,Suvarna,180,54,1.98,2024-12-07,2025-03-31,failed,114.0,114,1,failed
+P0673,L39,B,Picker,Rudrani,180,64,2.16,2025-04-01,2025-07-24,failed,114.0,114,1,failed
+P0674,L39,B,Picker,Rudrani,180,53,2.73,2025-07-24,2025-12-03,failed,132.0,132,1,failed
+P0675,L39,B,Picker,Suvarna,180,60,2.28,2025-12-03,2026-07-21,planned change,230.0,230,0,censored
+P0676,L39,B,Picker,Suvarna,180,53,2.01,2026-07-21,2026-11-26,failed,128.0,128,1,failed
+P0677,L39,B,Picker,Suvarna,180,55,2.22,2026-11-26,,still running,,30,0,censored
+P0678,L39,B,Shuttle box,Rudrani,180,65,2.15,2023-02-13,2023-06-10,failed,117.0,117,1,failed
+P0679,L39,B,Shuttle box,Suvarna,180,66,2.5,2023-06-11,2023-09-16,failed,97.0,97,1,failed
+P0680,L39,B,Shuttle box,Suvarna,180,53,2.22,2023-09-18,2024-02-21,failed,156.0,156,1,failed
+P0681,L39,B,Shuttle box,Suvarna,180,55,2.27,2024-02-22,2024-07-11,failed,140.0,140,1,failed
+P0682,L39,B,Shuttle box,Suvarna,180,57,2.46,2024-07-11,2024-10-01,failed,82.0,82,1,failed
+P0683,L39,B,Shuttle box,Suvarna,180,65,1.74,2024-10-01,2025-05-31,failed,242.0,242,1,failed
+P0684,L39,B,Shuttle box,Rudrani,180,57,2.61,2025-06-01,2025-12-18,failed,200.0,200,1,failed
+P0685,L39,B,Shuttle box,Rudrani,180,60,1.95,2025-12-19,2026-05-18,failed,150.0,150,1,failed
+P0686,L39,B,Shuttle box,Rudrani,180,58,1.65,2026-05-20,2026-10-26,failed,159.0,159,1,failed
+P0687,L39,B,Shuttle box,Rudrani,180,57,1.42,2026-10-28,,still running,,59,0,censored
+P0688,L40,C,Picker,Suvarna,180,44,1.78,2023-01-03,2023-06-10,failed,158.0,158,1,failed
+P0689,L40,C,Picker,Rudrani,180,51,1.77,2023-06-10,2023-09-11,failed,93.0,93,1,failed
+P0690,L40,C,Picker,Rudrani,180,54,2.4,2023-09-12,2023-12-25,failed,104.0,104,1,failed
+P0691,L40,C,Picker,Rudrani,180,64,3.19,2023-12-25,2024-01-24,failed,30.0,30,1,failed
+P0692,L40,C,Picker,Suvarna,180,58,2.04,2024-01-25,2024-06-20,failed,147.0,147,1,failed
+P0693,L40,C,Picker,Suvarna,180,47,1.47,2024-06-22,2024-12-23,failed,184.0,184,1,failed
+P0694,L40,C,Picker,Suvarna,180,52,1.82,2024-12-23,2025-05-08,failed,136.0,136,1,failed
+P0695,L40,C,Picker,Suvarna,180,56,1.96,2025-05-08,2025-08-16,failed,100.0,100,1,failed
+P0696,L40,C,Picker,Suvarna,180,60,1.44,2025-08-16,2026-02-18,planned change,186.0,186,0,censored
+P0697,L40,C,Picker,Rudrani,180,47,2.91,2026-02-19,2026-04-06,failed,46.0,46,1,failed
+P0698,L40,C,Picker,Rudrani,180,48,2.86,2026-04-08,2026-06-22,failed,75.0,75,1,failed
+P0699,L40,C,Picker,Rudrani,180,46,2.69,2026-06-22,2026-08-29,failed,68.0,68,1,failed
+P0700,L40,C,Picker,Rudrani,180,58,3.16,2026-08-29,2026-10-15,failed,47.0,47,1,failed
+P0701,L40,C,Picker,Suvarna,180,56,2.23,2026-10-15,,still running,,72,0,censored
+P0702,L40,C,Shuttle box,Rudrani,180,54,2.19,2023-02-05,2023-04-24,failed,78.0,78,1,failed
+P0703,L40,C,Shuttle box,Rudrani,180,42,2.22,2023-04-24,2023-09-05,failed,134.0,134,1,failed
+P0704,L40,C,Shuttle box,Rudrani,180,53,2.46,2023-09-05,2023-10-29,failed,54.0,54,1,failed
+P0705,L40,C,Shuttle box,Suvarna,180,57,2.0,2023-10-31,2024-07-09,failed,252.0,252,1,failed
+P0706,L40,C,Shuttle box,Suvarna,180,50,2.08,2024-07-11,2024-10-04,failed,85.0,85,1,failed
+P0707,L40,C,Shuttle box,Suvarna,180,54,1.94,2024-10-04,2025-01-08,failed,96.0,96,1,failed
+P0708,L40,C,Shuttle box,Suvarna,180,61,2.19,2025-01-09,2025-07-20,failed,192.0,192,1,failed
+P0709,L40,C,Shuttle box,Suvarna,180,50,1.3,2025-07-20,2026-09-29,failed,436.0,436,1,failed
+P0710,L40,C,Shuttle box,Rudrani,180,52,1.27,2026-09-30,,still running,,87,0,censored
